@@ -1,0 +1,23 @@
+# Python related
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# Logs
+*.log
+
+# Environment files
+*.env
+
+# Editor directories
+.vscode/
+.idea/
+
+# MacOS files
+.DS_Store

@@ -1,0 +1,11 @@
+# Kafka client for Python
+kafka-python==2.0.2
+
+# Google's Agent Development Kit
+google-generativeai>=0.3.0
+
+# HTTP requests for local LLM APIs
+requests==2.31.0
+
+# Optional: OpenAI compatibility for local LLMs
+openai>=1.0.0
